@@ -1,5 +1,5 @@
 # About Me:
-Mini Machine Learning tool<br>would love to have interested people join my startup projects<br>Learning Mathematics and CS core
+working on Mini Machine Learning tool<br>would love to have interested people join my startup projects<br>Learning Mathematics and CS core
 
 
 ## 🌐 Socials:
