@@ -1,5 +1,5 @@
 # About Me:
-Mini ML library yantragya<br>📖 Machine Learning Techniques and app development<br>Would love for collaboration 
+Building Ganitagya a learning platform <br>📖 Practicing machine learning and deep learning <br>
 
 
 ## 🌐 Socials:
